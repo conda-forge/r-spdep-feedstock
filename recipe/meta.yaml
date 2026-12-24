@@ -3,7 +3,7 @@
 
 package:
   name: r-spdep
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8cd0892392b26e7e437f25e820c9ffb12ee1a07174613026153db05004093688
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
